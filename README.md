@@ -39,8 +39,8 @@ Output
 ```json
 {
   "model": "catboost",
-  "mae": 12345.67  // Mean Absolute Error 
-  //"mse": 12345.67  # Mean Squared Error
+  "mae": 12345.67  /* Mean Absolute Error 
+  "mse": 12345.67  Mean Squared Error*/
 }
 
 ```
