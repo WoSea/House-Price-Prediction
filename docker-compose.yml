@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  house_price_api:
+    build: .
+    container_name: house_price_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
