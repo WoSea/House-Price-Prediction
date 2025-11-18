@@ -7,6 +7,7 @@ MODEL_PATH = "models/catboost_model.cbm"
 
 
 def train_catboost(X_train, y_train, X_val, y_val):
+    # MAE: Mean Absolute Error , MSE: Mean Squared Error
     model = CatBoostRegressor(
         iterations=1000,
         depth=8,
